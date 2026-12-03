@@ -342,3 +342,28 @@ ai-employee-knowledge-assistant/
         ├── service/    (EmployeeServiceTest, VectorStoreServiceTest, RagServiceTest)
         └── controller/ (EmployeeControllerTest)
 ```
+---
+
+## Screenshots
+
+Real screenshots of the live app.
+
+### Chat
+
+![AI assistant chat](docs/screenshots/ai-assistant-chat.png)
+
+### Chat answer
+
+![AI assistant chat answer](docs/screenshots/ai-assistant-chat-answer.png)
+
+### Employees
+
+![Employee list](docs/screenshots/ai-assistant-employees.png)
+
+### Documents
+
+![Uploaded documents](docs/screenshots/ai-assistant-documents.png)
+
+### Demo video
+
+[Watch the demo video (15.5s)](docs/demo-video.mp4) — assembled from 31 real screenshots of the live app; it is not a continuous screen recording.
